@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" fill="none" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="violet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.55"/>
+      <stop offset="60%" stop-color="#8B5CF6" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pink" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#EC4899" stop-opacity="0.42"/>
+      <stop offset="60%" stop-color="#EC4899" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="430" cy="230" rx="440" ry="300" fill="url(#violet)"/>
+  <ellipse cx="810" cy="330" rx="400" ry="260" fill="url(#pink)"/>
+</svg>
