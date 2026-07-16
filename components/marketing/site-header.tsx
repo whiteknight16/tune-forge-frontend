@@ -20,7 +20,7 @@ export function SiteHeader() {
             variant="ghost"
             className="hidden h-9 px-3 sm:inline-flex"
             nativeButton={false}
-            render={<Link href="#how-it-works" />}
+            render={<Link href="/#how-it-works" />}
           >
             How it works
           </Button>
@@ -28,7 +28,7 @@ export function SiteHeader() {
             variant="ghost"
             className="hidden h-9 px-3 sm:inline-flex"
             nativeButton={false}
-            render={<Link href="#pricing" />}
+            render={<Link href="/#pricing" />}
           >
             Pricing
           </Button>
