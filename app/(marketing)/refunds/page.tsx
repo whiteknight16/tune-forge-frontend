@@ -1,13 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ContentPage, PageHeader, Prose } from "@/components/marketing/prose";
+import { pageMetadata } from "@/lib/seo";
 import { LEGAL_UPDATED, SUPPORT_EMAIL } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Refunds — TuneForge",
+export const metadata: Metadata = pageMetadata({
+  title: "Refunds",
   description:
     "When credits come back automatically, and how to ask for a refund on a purchase.",
-};
+  path: "/refunds",
+});
 
 export default function RefundsPage() {
   return (

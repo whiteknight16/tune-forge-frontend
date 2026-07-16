@@ -5,11 +5,14 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Sign up — TuneForge",
+export const metadata: Metadata = pageMetadata({
+  title: "Sign up",
   description: "Create a TuneForge account and start with 50 free credits.",
-};
+  path: "/signup",
+  index: false,
+});
 
 export default function SignupPage() {
   return (

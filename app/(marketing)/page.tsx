@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Check } from "lucide-react";
+import { HomeJsonLd } from "@/components/seo/json-ld";
 import { DemoPlayer } from "@/components/tuneforge/demo-player";
 import { Button } from "@/components/ui/button";
 import {
@@ -70,6 +71,8 @@ const plans = [
 export default function Home() {
   return (
     <>
+      <HomeJsonLd />
+
       {/* Hero — the words and the artifact they produce, side by side */}
       <section className="relative overflow-hidden">
         <Image

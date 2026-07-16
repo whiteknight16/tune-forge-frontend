@@ -1,13 +1,15 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ContentPage, PageHeader, Prose } from "@/components/marketing/prose";
+import { pageMetadata } from "@/lib/seo";
 import { LEGAL_UPDATED, SUPPORT_EMAIL } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Cookies — TuneForge",
+export const metadata: Metadata = pageMetadata({
+  title: "Cookies",
   description:
     "TuneForge uses only what it needs to keep you signed in and remember your theme.",
-};
+  path: "/cookies",
+});
 
 export default function CookiesPage() {
   return (

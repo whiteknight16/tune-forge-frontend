@@ -2,11 +2,14 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ContentPage, PageHeader, Prose } from "@/components/marketing/prose";
 import { Button } from "@/components/ui/button";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "About — TuneForge",
-  description: "Why TuneForge exists, and what it is trying to be.",
-};
+export const metadata: Metadata = pageMetadata({
+  title: "About",
+  description:
+    "Why TuneForge exists: most people who want a song don't want a career in music. Describe it, and a few minutes later it's in your inbox.",
+  path: "/about",
+});
 
 export default function AboutPage() {
   return (

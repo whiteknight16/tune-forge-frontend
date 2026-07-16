@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ContentPage, PageHeader, Prose } from "@/components/marketing/prose";
+import { pageMetadata } from "@/lib/seo";
 import { LEGAL_UPDATED, SUPPORT_EMAIL } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Terms — TuneForge",
+export const metadata: Metadata = pageMetadata({
+  title: "Terms",
   description: "The rules for using TuneForge, in plain language.",
-};
+  path: "/terms",
+});
 
 export default function TermsPage() {
   return (

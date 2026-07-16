@@ -3,12 +3,14 @@ import Link from "next/link";
 import { Mail } from "lucide-react";
 import { ContentPage, PageHeader, Prose } from "@/components/marketing/prose";
 import { Card, CardContent } from "@/components/ui/card";
+import { pageMetadata } from "@/lib/seo";
 import { SUPPORT_EMAIL } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Contact — TuneForge",
+export const metadata: Metadata = pageMetadata({
+  title: "Contact",
   description: "How to reach TuneForge about a song, a payment, or your data.",
-};
+  path: "/contact",
+});
 
 // Until a real address is filled in, show it as plain text — a mailto: link
 // that goes nowhere is worse than no link.
